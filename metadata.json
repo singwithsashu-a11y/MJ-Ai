@@ -1,0 +1,6 @@
+{
+  "name": "MJ AI Studio",
+  "description": "Multilingual AI creative video studio with vision chat, script and storyboard planning, real FFmpeg video rendering, project management, and backend deployment guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
